@@ -1,16 +1,17 @@
 ---
-title: "Introducing Live Mode: a walkie-talkie for teams in the field"
-description: Live Mode Beta turns Carbon Voice into a walkie-talkie, with real-time talk, lock-screen push-to-talk on iPhone, desktop dispatch, and every message saved and transcribed. Plus a new setting to auto-play messages in a conversation.
+title: "Introducing Live Mode: a walkie-talkie that remembers everything"
+description: Talk in real time, with every word saved and transcribed. Live Mode Beta turns Carbon Voice into a walkie-talkie for the field and an open line to your team at the desk, with lock-screen push-to-talk on iPhone and replay of anything you missed. Plus a new setting to auto-play messages in a conversation.
 date: 2026-12-02
 authors: [carbonvoice]
 tags: [release, live-mode, ios, mac, playback, settings]
 image: /img/whats-new/live-mode-desktop-dispatch.webp
 ---
 
-# Introducing Live Mode: a walkie-talkie for teams in the field
+# Introducing Live Mode: a walkie-talkie that remembers everything
 
-Today we're launching **Live Mode Beta**, which turns Carbon Voice into a walkie-talkie
-for teams on the go: talk in real time, with every word saved and transcribed.
+Today we're launching **Live Mode Beta**: talk in real time, with every word saved and
+transcribed. Out in the field, it's a walkie-talkie that remembers everything. At your
+desk, it's an open line to your team.
 
 With Live Mode, you hear your team the moment they speak. Your crew can talk back and
 forth in real time, wherever they are. And coordinators and dispatchers back at the
@@ -46,8 +47,8 @@ individuals on job sites and in the field from one unified view. You hear the mo
 someone talks, so you can follow what's happening across the team and jump into any
 conversation in real time.
 
-For desk-based workers, it's also a great way to "whisper" across the team without
-having to keep checking messages.
+For desk-based workers, it's an open line to your team: "whisper" across the team the
+way you would in a shared office, without having to keep checking messages.
 
 ## ⏪ Nothing gets lost
 
