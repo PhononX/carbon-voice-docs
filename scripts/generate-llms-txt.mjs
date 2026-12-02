@@ -335,16 +335,16 @@ function buildIndex({pages}, sections, sizes) {
     '',
     `> ${SUMMARY}`,
     '',
-    'Four ways to read this documentation, coarsest last. Prefer the smallest one that',
-    'covers your question — the complete file is large enough that many fetch tools',
-    'truncate it silently.',
+    'This documentation is published at four sizes, smallest first. The largest is big',
+    'enough that some fetch tools return only part of it.',
     '',
-    `- One page: append \`.md\` to any page URL below, e.g. ${SITE_URL}/workspaces/create-a-workspace.md`,
-    '- One section: the `.txt` bundle listed under each heading below',
-    `- Every help article: ${SITE_URL}/llms-full.txt (${sizes.full}, ${pages.length} pages).`,
-    "  The What's New announcements are not in it — they are dated rather than evergreen,",
-    `  and have a bundle of their own at ${SITE_URL}/llms/whats-new.txt`,
+    `- One page: every page URL below is its Markdown, e.g. ${SITE_URL}/workspaces/create-a-workspace.md`,
+    '- One section: the `.txt` bundle named under each heading below',
+    `- Every help article: ${SITE_URL}/llms-full.txt (${sizes.full}, ${pages.length} pages)`,
     `- Canonical Markdown, with history: ${REPO_URL}`,
+    '',
+    "The What's New announcements are dated rather than evergreen, so llms-full.txt",
+    `leaves them out. Their own bundle is at ${SITE_URL}/llms/whats-new.txt.`,
     '',
   ];
 
@@ -383,7 +383,7 @@ function buildSection(section, {pages}) {
     `This file is the ${section.label} section of the Carbon Voice help center: ${
       section.pages.length
     } ${section.pages.length === 1 ? 'page' : 'pages'}, ${section.order}.`,
-    'Each page is also available on its own — append `.md` to its URL.',
+    'Each page is also published on its own, at its URL with `.md` appended.',
     '',
   ];
 
@@ -410,9 +410,9 @@ function buildFull({pages}, sections) {
     'License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)',
     '',
     `This file holds all ${pages.length} pages, in the same order as the site navigation.`,
-    'It is around 200 KB, which is more than some fetch tools will return in one request.',
-    'If your copy ends mid-page, nothing here is missing from the site — read the smaller',
-    'files instead, each of which is a complete document on its own:',
+    'It is large enough that some fetch tools return only part of it. A copy that ends',
+    'mid-page is truncated rather than incomplete at the source: the same text is also',
+    'published in smaller files, each a complete document on its own.',
     '',
     `  Index of every page:  ${SITE_URL}/llms.txt`,
     '  One section:          ' +
@@ -455,7 +455,7 @@ const sections = [
     label: "What's New",
     description:
       'Product updates and announcements, newest first. These are dated and superseded ' +
-      'over time, unlike the help articles above — check the date before relying on one.',
+      'over time, unlike the help articles above; each entry below carries its date.',
     order: 'newest first',
     pages: announcements,
   },

@@ -23,19 +23,19 @@ page. A sentence is plenty.
 
 ## For AI agents
 
-Machine-readable entry points to this documentation, smallest first. Prefer the
-smallest one that covers the question — the complete file is large enough that many
-fetch tools truncate it.
+Machine-readable entry points to this documentation, smallest first. The largest is
+big enough that some fetch tools return only part of it.
 
-- **One page** — append `.md` to any page URL. This page is at
-  [`/about.md`](pathname:///about.md), and it works for the
-  [What's New](/whats-new) announcements too.
+- **One page** — every page URL is also its Markdown with `.md` appended. This page is
+  at [`/about.md`](pathname:///about.md), and the
+  [What's New](/whats-new) announcements work the same way.
 - **One section** — [`/llms/workspaces.txt`](pathname:///llms/workspaces.txt) and one
   per section besides, each listed in `llms.txt`.
 - [`/llms.txt`](pathname:///llms.txt) — an index of every page with its description,
   and of the section bundles.
-- [`/llms-full.txt`](pathname:///llms-full.txt) — every help article in one file,
-  around 200 KB. The announcements are not in it: they are dated rather than
+- [`/llms-full.txt`](pathname:///llms-full.txt) — every help article in one file. It
+  is large enough that some fetch tools return only part of it. The announcements are
+  not in it: they are dated rather than
   evergreen, and adding them would push a file that some fetch tools already
   truncate further past the limit. They have their own bundle at
   [`/llms/whats-new.txt`](pathname:///llms/whats-new.txt).
