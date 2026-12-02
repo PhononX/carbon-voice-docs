@@ -35,6 +35,8 @@ version 2.0.57150 (release candidate), for Windows 10 or 11.
 
 4. **Click "Run anyway".** The screen expands to show the app name and "Unknown
    publisher", and a **Run anyway** button appears next to **Don't run** at the bottom.
+
+   ![The expanded Windows protected your PC screen, showing the app name and Unknown publisher, with the Run anyway button highlighted next to Don’t run](/img/getting-started/windows-smartscreen-run-anyway.webp)
 5. **Finish setup and sign in.** If Windows asks "Do you want to allow this app to make
    changes to your device?", click **Yes**. Follow the installer, then open Carbon Voice
    from the Start menu and sign in with your usual account.
