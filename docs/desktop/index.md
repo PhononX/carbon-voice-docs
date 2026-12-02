@@ -1,21 +1,20 @@
 ---
 title: Carbon Voice on desktop
 description: The wide-screen layout, how navigation differs from mobile, and the keyboard shortcuts that come with it.
-sidebar_position: 1.3
-sidebar_class_name: navIcon navIcon--keyboard
+sidebar_position: 0
 ---
 
 # Carbon Voice on desktop
 
 "Desktop" here means a wide screen rather than a particular device. You get the desktop
-layout in two places:
+layout in three places:
 
 - **The Mac app.** [Download it](https://www.getcarbon.app/download) if you haven't yet.
-  A Windows version is coming.
+- **The Windows app**, now in alpha. [Install it](windows.md) on Windows 10 or 11.
 - **A browser on a desktop-sized window**, at
   [carbonvoice.app](https://carbonvoice.app).
 
-Either way it's the same app and the same account as on your phone. What changes is the
+Whichever you use, it's the same app and the same account as on your phone. What changes is the
 layout, and a few things live somewhere else as a result.
 
 ![Carbon Voice on desktop, showing the navigation sidebar, the conversation list, and an open conversation](/img/getting-started/carbon-voice-desktop.webp)
@@ -59,6 +58,8 @@ wide you've made it.
 
 ## Keyboard shortcuts
 
+These aren't in the [Windows app](windows.md) yet.
+
 | Shortcut | Does |
 |---|---|
 | **⌘K** | Open search |
@@ -75,11 +76,12 @@ Once a panel has focus, the arrow keys move through it and **Enter** opens what'
 On macOS there's a second set that works even when Carbon Voice isn't the app you're in, so
 you can record a message without switching windows, or send to a conversation from a
 keystroke. That's covered separately in
-[Keyboard shortcuts](quick-capture/keyboard-shortcuts.md).
+[Keyboard shortcuts](../quick-capture/keyboard-shortcuts.md).
 
 ## Related
 
-- [Keyboard shortcuts](quick-capture/keyboard-shortcuts.md) — the global ones, which work
+- [Keyboard shortcuts](../quick-capture/keyboard-shortcuts.md) — the global ones, which work
   from any app on your Mac.
-- [Speed Dial](quick-capture/speed-dial.md)
-- [A tour of the app](a-tour-of-the-app.md)
+- [Speed Dial](../quick-capture/speed-dial.md)
+- [Carbon Voice for Windows (alpha)](windows.md) — installing the Windows app.
+- [A tour of the app](../a-tour-of-the-app.md)
