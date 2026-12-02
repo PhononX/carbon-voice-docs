@@ -11,8 +11,8 @@ Carbon Voice for Windows is in alpha. Setup takes about a minute. When you open 
 installer, Windows shows a red warning screen. That's expected, and the steps below get you
 past it.
 
-**[Download for Windows](https://code-magic-builds.s3.amazonaws.com/sparkle/prod-rc/windows/CarbonVoice-2.0.57150-setup.exe)** —
-version 2.0.57150 (release candidate), for Windows 10 or 11.
+**[Download for Windows](https://code-magic-builds.s3.amazonaws.com/sparkle/prod/windows/CarbonVoice-latest-setup.exe)**,
+for Windows 10 or 11.
 
 > **You will see a red "Windows protected your PC" screen.** Click **More info**, then
 > **Run anyway**. Windows shows this for new apps that not many people have installed yet,
@@ -21,13 +21,13 @@ version 2.0.57150 (release candidate), for Windows 10 or 11.
 
 ## Install it
 
-1. **Download the installer.** The file is named `CarbonVoice-2.0.57150-setup.exe`. If your
+1. **Download the installer.** The file is named `CarbonVoice-latest-setup.exe`. If your
    browser says the file "isn't commonly downloaded", keep it:
    - **Edge:** hover over the download, click **…**, then **Keep**, then **Show more**, then
      **Keep anyway**.
    - **Chrome:** click **Keep** or **Download anyway**.
 2. **Open the file.** Open your Downloads folder, or click the file in your browser's
-   download bar, and double-click `CarbonVoice-2.0.57150-setup.exe`.
+   download bar, and double-click `CarbonVoice-latest-setup.exe`.
 3. **Click "More info" on the red screen.** Ignore **Don't run**. Click the underlined
    **More info** link under the message instead.
 
