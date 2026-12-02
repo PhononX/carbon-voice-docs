@@ -31,6 +31,6 @@ person, without stopping what you were doing.
 
 ## Related
 
-- [Carbon Voice on desktop](../desktop.md)
+- [Carbon Voice on desktop](../desktop/index.md)
 - [Quick Send](../conversations/your-conversation-list/quick-send.md) — the in-app version:
   favorite conversations pinned to Home.

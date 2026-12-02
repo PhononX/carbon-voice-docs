@@ -1,9 +1,8 @@
 ---
 title: Carbon Voice for Windows (alpha)
 description: Install the Carbon Voice alpha on Windows 10 or 11, get past the SmartScreen warning, and know what to expect from an early build.
-sidebar_position: 1.35
+sidebar_position: 1
 sidebar_label: Windows (alpha)
-sidebar_class_name: navIcon navIcon--monitor-down
 ---
 
 # Carbon Voice for Windows (alpha)
@@ -54,11 +53,11 @@ You're one of the first people using Carbon Voice on Windows. That means:
   recognizes the app. Use the same steps: **More info**, then **Run anyway**.
 
 Once you're in, the app uses the same wide-screen layout as the Mac app and the web. See
-[Carbon Voice on desktop](desktop.md) for how it's laid out.
+[Carbon Voice on desktop](index.md) for how it's laid out.
 
 > **Placeholder.** Which keyboard shortcuts work on Windows, and their key combinations,
 > has not been documented yet. The shortcuts on the desktop and
-> [Quick Capture](quick-capture/index.md) pages are written for the Mac.
+> [Quick Capture](../quick-capture/index.md) pages are written for the Mac.
 
 ## Tell us what you find
 
@@ -77,5 +76,5 @@ browser at [carbonvoice.app](https://carbonvoice.app).
 
 ## Related
 
-- [Carbon Voice on desktop](desktop.md) — the wide-screen layout and in-app shortcuts.
-- [A tour of the app](a-tour-of-the-app.md)
+- [Carbon Voice on desktop](index.md) — the wide-screen layout and in-app shortcuts.
+- [A tour of the app](../a-tour-of-the-app.md)

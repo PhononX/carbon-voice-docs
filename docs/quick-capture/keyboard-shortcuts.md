@@ -46,4 +46,4 @@ can also **hold the spacebar** to record and release to stop.
 
 - [Speed Dial](speed-dial.md)
 - [The menu bar app](menu-bar.md)
-- [Carbon Voice on desktop](../desktop.md) — the in-app shortcuts, which are separate.
+- [Carbon Voice on desktop](../desktop/index.md) — the in-app shortcuts, which are separate.

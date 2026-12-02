@@ -1,8 +1,7 @@
 ---
 title: Carbon Voice on desktop
 description: The wide-screen layout, how navigation differs from mobile, and the keyboard shortcuts that come with it.
-sidebar_position: 1.3
-sidebar_class_name: navIcon navIcon--keyboard
+sidebar_position: 0
 ---
 
 # Carbon Voice on desktop
@@ -75,12 +74,12 @@ Once a panel has focus, the arrow keys move through it and **Enter** opens what'
 On macOS there's a second set that works even when Carbon Voice isn't the app you're in, so
 you can record a message without switching windows, or send to a conversation from a
 keystroke. That's covered separately in
-[Keyboard shortcuts](quick-capture/keyboard-shortcuts.md).
+[Keyboard shortcuts](../quick-capture/keyboard-shortcuts.md).
 
 ## Related
 
-- [Keyboard shortcuts](quick-capture/keyboard-shortcuts.md) — the global ones, which work
+- [Keyboard shortcuts](../quick-capture/keyboard-shortcuts.md) — the global ones, which work
   from any app on your Mac.
-- [Speed Dial](quick-capture/speed-dial.md)
+- [Speed Dial](../quick-capture/speed-dial.md)
 - [Carbon Voice for Windows (alpha)](windows.md) — installing the Windows app.
-- [A tour of the app](a-tour-of-the-app.md)
+- [A tour of the app](../a-tour-of-the-app.md)

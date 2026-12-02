@@ -634,10 +634,6 @@ h4 {
   --nav-icon: url('/img/nav/compass.svg');
 }
 
-.navIcon--monitor-down {
-  --nav-icon: url('/img/nav/monitor-down.svg');
-}
-
 /* "Ask AI" navbar dropdown (src/components/AskAI). Styled as a quieter sibling
    of the search box: search is how you find a page, this is how you ask a
    question about one. */
