@@ -57,9 +57,9 @@ You're one of the first people using Carbon Voice on Windows. That means:
 Once you're in, the app uses the same wide-screen layout as the Mac app and the web. See
 [Carbon Voice on desktop](index.md) for how it's laid out.
 
-> **Placeholder.** Which keyboard shortcuts work on Windows, and their key combinations,
-> has not been documented yet. The shortcuts on the desktop and
-> [Quick Capture](../quick-capture/index.md) pages are written for the Mac.
+Keyboard shortcuts aren't in the Windows app yet. The ones on the
+[desktop](index.md#keyboard-shortcuts) and [Quick Capture](../quick-capture/index.md) pages
+are for the Mac.
 
 ## Tell us what you find
 

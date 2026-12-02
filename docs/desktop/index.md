@@ -58,6 +58,8 @@ wide you've made it.
 
 ## Keyboard shortcuts
 
+These aren't in the [Windows app](windows.md) yet.
+
 | Shortcut | Does |
 |---|---|
 | **⌘K** | Open search |
