@@ -121,8 +121,10 @@ function decodeEntities(text) {
 }
 
 /**
- * Rewrites every link that depends on where the file sits into an absolute site
- * URL. Two kinds need it, and both appear in the sources:
+ * Rewrites every link that depends on where the file sits into an absolute URL,
+ * and points the ones that lead to another page at that page's Markdown twin.
+ *
+ * Three kinds appear in the sources:
  *
  *   - Relative Markdown links, which the help articles use. In docs/ a link like
  *     `(catch-up-with-ai.md)` resolves against the file's own directory, which
@@ -131,16 +133,22 @@ function decodeEntities(text) {
  *     directory at all, and in a per-page `.md` twin the depth shifts — `/ai.md`
  *     sits at the root, so a link meant for `/ai/catch-up-with-ai` would resolve
  *     to `/catch-up-with-ai`.
- *   - Root-relative links, which the announcements use for cross-links into the
- *     help articles (`/ai-assistants`) and which every page uses for images
- *     (`/img/...`). These need an origin: a file handed to an agent as text has
- *     no document base for a leading `/` to resolve against.
+ *   - Root-relative links to another page, which the announcements use to cross
+ *     into the help articles (`/ai-assistants`).
+ *   - Root-relative links to a file rather than a page — the images every page
+ *     uses (`/img/...`). These only need an origin.
+ *
+ * A link that leads to a page becomes that page's `.md`, so an agent reading one
+ * of these files stays in Markdown instead of being handed HTML it would have to
+ * parse. A link to anything else is left pointing where it pointed, with an
+ * origin in front: a file handed to an agent as text has no document base for a
+ * leading `/` to resolve against.
  *
  * A relative target that resolves to no known page is left untouched rather than
  * guessed at; Docusaurus already fails the build on a broken Markdown link, so
  * this only fires for links it deliberately allows.
  */
-function absolutizeLinks(body, page, routeBySource) {
+function absolutizeLinks(body, page, routeBySource, routes) {
   const dir = path.posix.dirname(page.sourceRel);
   return body
     .replace(
@@ -148,10 +156,14 @@ function absolutizeLinks(body, page, routeBySource) {
       (match, target, hash = '') => {
         const source = path.posix.normalize(path.posix.join(dir, target));
         const route = routeBySource.get(source);
-        return route ? `](${SITE_URL}${route}${hash})` : match;
+        return route ? `](${SITE_URL}${markdownRoute(route)}${hash})` : match;
       },
     )
-    .replace(/\]\((\/(?!\/)[^)\s]*)\)/g, `](${SITE_URL}$1)`);
+    .replace(/\]\((\/(?!\/)[^)\s#]*)(#[^)\s]*)?\)/g, (match, target, hash = '') => {
+      // A page keeps its twin; an image or any other file keeps its own URL.
+      const suffix = routes.has(target) ? markdownRoute(target) : target;
+      return `](${SITE_URL}${suffix}${hash})`;
+    });
 }
 
 /** The URL a page's Markdown twin is served at: /ai -> /ai.md, / -> /index.md */
@@ -288,10 +300,16 @@ function sectionsOf({pages, categories}) {
   return sections;
 }
 
-/** `- [Title](url): description`, the one line each page gets in an index. */
+/**
+ * `- [Title](url): description`, the one line each page gets in an index.
+ *
+ * The link is the page's Markdown twin, not its rendered page: an index read by
+ * an agent should hand it the format it can use, and the twin's own header names
+ * the HTML URL for anything that wants to cite or link to the page itself.
+ */
 function pageEntry(page) {
   const date = page.date ? ` (${page.date})` : '';
-  return `- [${page.title}](${SITE_URL}${page.route})${date}${
+  return `- [${page.title}](${SITE_URL}${markdownRoute(page.route)})${date}${
     page.description ? `: ${page.description}` : ''
   }`;
 }
@@ -300,6 +318,7 @@ function pageEntry(page) {
 function pageBody(page) {
   return [
     `URL: ${SITE_URL}${page.route}`,
+    `Markdown: ${SITE_URL}${markdownRoute(page.route)}`,
     `Source: ${RAW_URL}/${page.sourceRel}`,
     '',
     page.text,
@@ -424,8 +443,9 @@ const twinned = [...pages, ...announcements];
 // Keyed by path from the repository root, so a link out of whats-new/ and a link
 // out of docs/ cannot resolve to each other by accident.
 const routeBySource = new Map(twinned.map((page) => [page.sourceRel, page.route]));
+const routes = new Set(twinned.map((page) => page.route));
 for (const page of twinned) {
-  page.text = absolutizeLinks(cleanForAgents(page.body), page, routeBySource);
+  page.text = absolutizeLinks(cleanForAgents(page.body), page, routeBySource, routes);
 }
 
 const sections = [

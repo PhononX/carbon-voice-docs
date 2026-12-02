@@ -42,16 +42,23 @@ fetch tools truncate it.
 - [`/sitemap.xml`](pathname:///sitemap.xml) — every canonical URL on this site.
 
 All of these are regenerated from `docs/` on every build, so they never drift from the
-pages above. Links inside them are absolute, so they can be followed from anywhere.
+pages above. Links inside them are absolute, and a link that leads to another page
+points at that page's `.md`, so you can follow the whole help center without parsing
+any HTML. Links to images keep pointing at the image.
 
 Every rendered page also names its Markdown twin in the `<head>`, as
 `<link rel="alternate" type="text/markdown">`, so a crawler that arrives on a page
 without having read this one can still find it.
 
-One thing this site cannot offer: it is published on GitHub Pages, which serves static
-files and cannot set response headers or vary a response by `Accept`. So there is no
-`Link:` header advertising the twin, and no `Accept: text/markdown` content
-negotiation — appending `.md` is how you ask for Markdown here.
+Two things this site cannot offer, both because it is published on GitHub Pages, which
+serves static files and cannot set response headers or vary a response by `Accept`:
+
+- No `Link:` header advertising the twin, and no `Accept: text/markdown` content
+  negotiation. Appending `.md` is how you ask for Markdown here.
+- A `.md` URL that does not exist returns the site's ordinary HTML 404 page rather
+  than a short Markdown one. GitHub Pages serves a single `404.html` for every miss
+  and cannot vary it by extension. If you guessed a URL, [`/llms.txt`](pathname:///llms.txt)
+  lists every page there is.
 
 Building against the Carbon Voice API is documented separately at
 [developer.carbonvoice.app](https://developer.carbonvoice.app).
