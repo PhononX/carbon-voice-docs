@@ -1,9 +1,9 @@
 ---
 title: Carbon Voice on iPhone Duo, and full-screen iPad
-description: The Carbon Voice iPhone app now takes advantage of iPhone Duo, with quick access to Live, filters, and Notebook on the cover screen and a full desktop layout when you unfold it. iPad gets full-screen support too.
+description: The Carbon Voice iPhone app now takes advantage of iPhone Duo, with quick access to Live Mode, filters, and Notebook on the cover screen and a full desktop layout when you unfold it. iPad gets full-screen support too.
 date: 2026-12-03
 authors: [carbonvoice]
-tags: [release, iphone-duo, ipad, live]
+tags: [release, iphone-duo, ipad, ios, live-mode]
 ---
 
 # Carbon Voice on iPhone Duo, and full-screen iPad
@@ -21,21 +21,22 @@ Update Carbon Voice from the App Store to get it.
 A few things you'll notice on the home screen, all on the right side within easy reach
 of your thumb:
 
-- **Live** is one tap away. More on that below.
+- **Live Mode** is one tap away. More on that below.
 - **A quick filter** narrows your conversation list, so you can jump straight to your
   unread conversations.
 - **Notebook** is in the menu on the right, so you can get to any of your Notebook items,
   like action items and voice memos, from anywhere.
 
-![The Carbon Voice home screen on the iPhone Duo cover screen, with Live, the filter, and the Notebook menu on the right](/img/whats-new/iphone-duo-home.webp)
+![The Carbon Voice home screen on the iPhone Duo cover screen, with Live Mode, the filter, and the Notebook menu on the right](/img/whats-new/iphone-duo-home.webp)
 
-## Live: your team's walkie-talkie
+## Live Mode: your team's walkie-talkie
 
-**Live** puts you in push-to-talk mode. New messages play automatically as they arrive,
-even when your phone is locked, like a walkie-talkie. Pick who to talk to, and press to
-reply.
+**Live Mode** puts you in push-to-talk mode. New messages play automatically as they
+arrive, even when your phone is locked, like a walkie-talkie. Pick who to talk to, and
+press to reply. For scan lists, lock-screen push-to-talk, and replay, see
+[Introducing Live Mode](/whats-new/2026/12/02/introducing-live-mode).
 
-![Live mode on the iPhone Duo cover screen, waiting for new messages with the history below](/img/whats-new/iphone-duo-live.webp)
+![Live Mode on the iPhone Duo cover screen, waiting for new messages with the history below](/img/whats-new/iphone-duo-live.webp)
 
 ## Inside a conversation
 
@@ -59,7 +60,7 @@ conversations on the left and the selected conversation on the right.
 
 Tap the sidebar button at the top to collapse the list and see only the conversation.
 Tap it again to bring the list back. The quick filter for unread conversations and the
-**Live** button are right there on this screen too.
+**Live Mode** button are right there on this screen too.
 
 ![The Carbon Voice desktop layout on the iPhone Duo inner screen, with conversations on the left and the Daily Update conversation on the right](/img/whats-new/iphone-duo-inner-screen.webp)
 
