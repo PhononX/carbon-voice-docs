@@ -47,8 +47,8 @@ to:
 - **Filtering** the messages in the conversation.
 - **[Bullet points](/ai/auto-bulleted-summaries)**, to turn messages into a quick summary
   you can scan.
-- **AI-only messages**, to see just what AI added to the conversation, like suggested
-  action items.
+- **[AI Only](/ai/one-tap-summaries)**, to replace each message with its AI summary, so
+  you get the main points without reading every transcript.
 
 ![A conversation on the iPhone Duo cover screen, with back navigation and the conversation tools on the right](/img/whats-new/iphone-duo-conversation.webp)
 
