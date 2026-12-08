@@ -10,7 +10,7 @@ sidebar_position: 0
 layout in three places:
 
 - **The Mac app.** [Download it](https://www.getcarbon.app/download) if you haven't yet.
-- **The Windows app**, now in alpha. [Install it](windows.md) on Windows 10 or 11.
+- **The Windows app**, now in beta. [Install it](windows.md) on Windows 10 or 11.
 - **A browser on a desktop-sized window**, at
   [carbonvoice.app](https://carbonvoice.app).
 
@@ -83,5 +83,5 @@ keystroke. That's covered separately in
 - [Keyboard shortcuts](../quick-capture/keyboard-shortcuts.md) — the global ones, which work
   from any app on your Mac.
 - [Speed Dial](../quick-capture/speed-dial.md)
-- [Carbon Voice for Windows (alpha)](windows.md) — installing the Windows app.
+- [Carbon Voice for Windows (beta)](windows.md) — installing the Windows app.
 - [A tour of the app](../a-tour-of-the-app.md)
