@@ -1,13 +1,13 @@
 ---
-title: Carbon Voice for Windows (alpha)
-description: Install the Carbon Voice alpha on Windows 10 or 11, get past the SmartScreen warning, and know what to expect from an early build.
+title: Carbon Voice for Windows (beta)
+description: Install the Carbon Voice beta on Windows 10 or 11, get past the SmartScreen warning, and know what to expect from an early build.
 sidebar_position: 1
-sidebar_label: Windows (alpha)
+sidebar_label: Windows (beta)
 ---
 
-# Carbon Voice for Windows (alpha)
+# Carbon Voice for Windows (beta)
 
-Carbon Voice for Windows is in alpha. Setup takes about a minute. When you open the
+Carbon Voice for Windows is in beta. Setup takes about a minute. When you open the
 installer, Windows shows a red warning screen. That's expected, and the steps below get you
 past it.
 
@@ -16,7 +16,7 @@ for Windows 10 or 11.
 
 > **You will see a red "Windows protected your PC" screen.** Click **More info**, then
 > **Run anyway**. Windows shows this for new apps that not many people have installed yet,
-> and every alpha build starts out that way. Don't click **Don't run**, or the install
+> and every beta build starts out that way. Don't click **Don't run**, or the install
 > stops.
 
 ## Install it
@@ -41,7 +41,7 @@ for Windows 10 or 11.
    changes to your device?", click **Yes**. Follow the installer, then open Carbon Voice
    from the Start menu and sign in with your usual account.
 
-## What to expect in the alpha
+## What to expect in the beta
 
 You're one of the first people using Carbon Voice on Windows. That means:
 

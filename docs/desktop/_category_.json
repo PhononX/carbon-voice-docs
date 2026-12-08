@@ -2,7 +2,7 @@
   "label": "Desktop",
   "position": 1.3,
   "customProps": {
-    "description": "The Mac app, the Windows alpha, and Carbon Voice in a desktop browser."
+    "description": "The Mac app, the Windows beta, and Carbon Voice in a desktop browser."
   },
   "className": "navIcon navIcon--keyboard"
 }
