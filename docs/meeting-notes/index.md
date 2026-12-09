@@ -28,10 +28,12 @@ message was transcribed the moment it was said.
    async.
 2. **[Run an async meeting](run-an-async-meeting.md)** — set a topic and a reply deadline,
    and let people contribute.
-3. **[Get the notes](get-the-notes.md)** — the summary, the transcript, and what AI can
+3. **[Kick-off message tips and prompts](kick-off-messages.md)** — what to say in the first
+   message, and prompts to adapt.
+4. **[Get the notes](get-the-notes.md)** — the summary, the transcript, and what AI can
    reshape them into.
-4. **[Action items](action-items.md)** — what AI found that someone needs to do.
-5. **[Share the notes](share-the-notes.md)** — into another conversation, your notes app,
+5. **[Action items](action-items.md)** — what AI found that someone needs to do.
+6. **[Share the notes](share-the-notes.md)** — into another conversation, your notes app,
    or wherever your team keeps decisions.
 
 ## Related

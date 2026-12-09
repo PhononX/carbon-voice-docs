@@ -26,7 +26,9 @@ The first message sets up the discussion. Say what you want people to weigh in o
 what a useful answer looks like. Tap **Record Kick-off** to record it.
 
 A good kick-off is a specific question. "Thoughts on the roadmap?" gets you silence;
-"Which of these three things should we cut, and why?" gets you a decision.
+"Which of these three things should we cut, and why?" gets you a decision. For what to say
+and prompts you can adapt, see
+[Kick-off message tips and prompts](kick-off-messages.md).
 
 ## While it's running
 
@@ -55,5 +57,6 @@ but already read.
 
 ## Related
 
+- [Kick-off message tips and prompts](kick-off-messages.md)
 - [Get the notes](get-the-notes.md)
 - [Types of conversations](../conversations/creating/types-of-conversations.md)

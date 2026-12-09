@@ -17,3 +17,5 @@ the most recent on top.
 - **[Access & sharing](access-and-sharing/index.md)** — who can join, sharing links,
   and history settings.
 - **[Reminders](reminders.md)** — a scheduled prompt that replaces a standing meeting.
+- **[Great conversations](great-conversations.md)** — discussions that work better async,
+  and how to set each one up.
